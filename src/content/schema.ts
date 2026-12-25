@@ -35,7 +35,7 @@ const costLang = z
       )
       .min(1),
     payment: z.string(),
-    /** The info letter's payment block when the call for papers prints less than the site (EN 2027: one correspondent bank of three). */
+    /** The info letter's payment block when it prints less than the site (EN 2027: how to pay, without the refund policy). */
     paymentLetter: z.string().optional(),
   })
   .strict();
