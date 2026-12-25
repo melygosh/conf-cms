@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { ui } from '../../src/i18n/ui';
 import { toRoman } from '../../src/lib/conference';
 import { ordinalWord } from '../../src/lib/letter';
+import { md } from '../../src/lib/markdown';
 import { attr, conference as c, letters, site } from './expected';
 
 const cap = (s: string) => s[0].toUpperCase() + s.slice(1);
@@ -76,14 +77,12 @@ describe('info letter inner pages', () => {
     for (const d of c.deadlines.filter((x) => x.title[lang])) expect(tline).toContain(d.title[lang]!);
   });
 
-  it.each(letters)('%s shows the letter payment block when the call for papers prints a shorter one', (lang, html) => {
+  it.each(letters)('%s shows the letter payment block when it is shorter than the site one', (lang, html) => {
     const { payment, paymentLetter } = c.cost[lang];
     if (!paymentLetter) return;
-    const lines = (md: string) => md.split('\n').map((l) => l.replace(/<br>|\*/g, '').trim()).filter((l) => l.length > 10);
-    // Markdown writes ' as &#39;.
-    const page = html.replaceAll('&#39;', "'");
-    for (const line of lines(paymentLetter)) expect(page).toContain(text(line));
-    for (const line of lines(payment).filter((l) => !lines(paymentLetter).includes(l))) expect(page).not.toContain(text(line));
+    expect(html).toContain(md(paymentLetter));
+    const lines = (markdown: string) => md(markdown).split('\n').filter((l) => l.length > 10);
+    for (const line of lines(payment).filter((l) => !lines(paymentLetter).includes(l))) expect(html).not.toContain(line);
   });
 
   it.each(letters)('%s lists every committee member verbatim', (lang, html) => {

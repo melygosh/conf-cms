@@ -229,7 +229,8 @@ cost:
       Призначення платежу: За участь у конференції (Прізвище, ім'я, по батькові учасника)
 
       **Увага!** Обов'язково вказувати призначення платежу і ПІБ учасника, без них кошти не зарахуються і участь не підтвердиться.
-  # EN-лист: 10 USD. Реквізити для оплати з-за кордону — «Реквізити Рогового долари.docx» (організатори, 18.11.2026), дослівно; у листі — як у EN-буклеті.
+  # EN-лист: 10 USD. Оплата з-за кордону — через LiqPay за запитом; порядок оплати й повернення коштів — «Оплата для іноземців.docx»
+  # (організатори, 25.12.2026), EN-частина дослівно. Замінює доларові SWIFT-реквізити від 18.11.2026.
   # Останнє речення note — не з листа: публікація у Віснику безкоштовна (як і в UA).
   en:
     items:
@@ -237,48 +238,49 @@ cost:
         amount: 10 USD
         note: The registration fee covers the costs of equipment maintenance, office supplies, information services, publication of the abstract book, conference program, list of participants, etc. Publication of papers in the Bulletin of NTU "KhPI" is free of charge.
     payment: |
-      **Payment Information for the Registration Fee**
+      **Registration Fee Payment for International Participants**
 
-      *Company details*<br>
-      Company Name: Proprietor Anton Rogovyi<br>
-      IBAN Code: UA963052990000026001025937309<br>
-      Name of the bank: JSC CB "PRIVATBANK", 1D HRUSHEVSKOHO STR., KYIV, 01001, UKRAINE<br>
-      Bank SWIFT Code: PBANUA2X<br>
-      Company address: 61176, Ukraine, Kharkiv Region, Kharkiv city, Saltivske Highway, building 262A, apartment 254
+      International participants wishing to pay the conference registration fee are required to send a payment request to the Organizing Committee by email at [imconf@gmail.com](mailto:imconf@gmail.com).
 
-      *Correspondent banks*<br>
-      Account in the correspondent bank: 001-1-000080<br>
-      SWIFT Code of the correspondent bank: CHASUS33<br>
-      Correspondent bank: JP Morgan Chase Bank, New York, USA
+      The request should include the participant's full name, institutional affiliation, and country.
 
-      or<br>
-      Account in the correspondent bank: 890-0085-754<br>
-      SWIFT Code of the correspondent bank: IRVT US 3N<br>
-      Correspondent bank: The Bank of New York Mellon, New York, USA
+      Upon receipt of the request, the Organizing Committee will issue an electronic invoice containing a link for online payment via the LiqPay payment system.
 
-      or<br>
-      Account in the correspondent bank: 36445343<br>
-      SWIFT Code of the correspondent bank: CITI US 33<br>
-      Correspondent bank: Citibank N.A., NEW YORK, USA
+      Upon successful completion of the payment, the participant will receive an electronic payment confirmation.
 
-      Payment Purpose: Conference registration fee, Participant's last name and first name.
-    # EN-лист друкує лише один кореспондентський банк (організатори, 18.11.2026).
+      **Cancellation and Refund Policy**
+
+      Participants who wish to cancel their participation in the conference may submit a request for a refund of the registration fee.
+
+      To request a refund, participants must send a written request to the Organizing Committee by email at [imconf@gmail.com](mailto:imconf@gmail.com), providing the following information:
+
+      - participant's full name;
+      - payment date and amount;
+      - transaction ID or proof of payment;
+      - reason for cancellation (optional).
+
+      Refund conditions:
+
+      - If participation is cancelled before the start of the conference, the registration fee will be refunded in full.
+      - Once the conference has commenced, the registration fee is non-refundable, except as required by applicable Ukrainian law.
+      - If the conference is cancelled by the organizers, the registration fee will be refunded in full.
+
+      Payments made through the LiqPay payment system will be refunded via the same payment system to the original payment method.
+
+      The organizers will initiate the refund within 14 calendar days of receiving a duly completed refund request and verifying the payment. The actual time required for the funds to be credited may vary depending on the processing procedures of the bank and the payment system.
+
+      For any questions regarding payments, cancellations, or refunds, please contact the Conference Organizing Committee at [imconf@gmail.com](mailto:imconf@gmail.com).
+    # У листі — лише порядок оплати; політика повернення коштів — на сайті.
     paymentLetter: |
-      **Payment Information for the Registration Fee**
+      **Registration Fee Payment for International Participants**
 
-      *Company details*<br>
-      Company Name: Proprietor Anton Rogovyi<br>
-      IBAN Code: UA963052990000026001025937309<br>
-      Name of the bank: JSC CB "PRIVATBANK", 1D HRUSHEVSKOHO STR., KYIV, 01001, UKRAINE<br>
-      Bank SWIFT Code: PBANUA2X<br>
-      Company address: 61176, Ukraine, Kharkiv Region, Kharkiv city, Saltivske Highway, building 262A, apartment 254
+      International participants wishing to pay the conference registration fee are required to send a payment request to the Organizing Committee by email at [imconf@gmail.com](mailto:imconf@gmail.com).
 
-      *Correspondent bank*<br>
-      Account in the correspondent bank: 001-1-000080<br>
-      SWIFT Code of the correspondent bank: CHASUS33<br>
-      Correspondent bank: JP Morgan Chase Bank, New York, USA
+      The request should include the participant's full name, institutional affiliation, and country.
 
-      Payment Description: Conference registration fee, Participant's last name and first name.
+      Upon receipt of the request, the Organizing Committee will issue an electronic invoice containing a link for online payment via the LiqPay payment system.
+
+      Upon successful completion of the payment, the participant will receive an electronic payment confirmation.
 
 authors:
   - title:
